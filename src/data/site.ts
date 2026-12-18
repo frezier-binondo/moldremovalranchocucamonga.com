@@ -1,5 +1,5 @@
 export const SITE = {
-  brandName: "Crown Concrete Contractor Schertz",
+  brandName: "Mold removal Rancho Cucamonga",
   tagline: "Rancho Cucamonga Mold Removal & Remediation Specialists",
   domain: "https://moldremovalranchocucamonga.com",
   phoneRaw: "+17262689261",
