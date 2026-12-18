@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --brand-navy: #0f172a;
+  --brand-teal: #0f766e;
+  --brand-emerald: #10b981;
+  --brand-amber: #ea580c;
+  --link-popup-bg: #fef3c7;
+  --link-popup-hover: #f59e0b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Underlined body links with vivid popup highlight color */
+.body-link {
+  color: #0f766e;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #f59e0b;
+  text-underline-offset: 4px;
+  background-color: rgba(254, 243, 199, 0.72);
+  padding: 0.08rem 0.3rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+  transition: background-color 180ms ease, color 180ms ease, text-decoration-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.body-link:hover,
+.body-link:focus-visible {
+  background-color: #f59e0b;
+  color: #0f172a;
+  text-decoration-color: #0f172a;
+  box-shadow: 0 2px 10px rgba(245, 158, 11, 0.32);
+  outline: none;
+}
+
+.body-link-dark {
+  color: #5eead4;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #fbbf24;
+  text-underline-offset: 4px;
+  background-color: rgba(251, 191, 36, 0.15);
+  padding: 0.08rem 0.3rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.body-link-dark:hover,
+.body-link-dark:focus-visible {
+  background-color: #fbbf24;
+  color: #0f172a;
+  text-decoration-color: #0f172a;
+  outline: none;
+}
+
+@keyframes subtlePulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.55;
+  }
+}
+
+.animate-live-dot {
+  animation: subtlePulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
